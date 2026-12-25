@@ -1,12 +1,14 @@
 name = "edgetunnel"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
+compatibility_flags = ["nodejs_compat"]
 keep_vars = true
 workers_dev = true
 
 [[kv_namespaces]]
 binding = "KV"
 id = "1ec966561d5c40169db3ec25e8189452"
+
 
 
 
